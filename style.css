@@ -160,7 +160,7 @@ body{
 
 /* RESPONSIVE */
 @media (max-width:900px){
-  .resume-link { white-space: nowrap; }
+  .resume-link { display: block; text-align: center; width: 90%; margin-left: 0; }
   .about-grid{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
   .header-inner{flex-direction:column;gap:8px}
